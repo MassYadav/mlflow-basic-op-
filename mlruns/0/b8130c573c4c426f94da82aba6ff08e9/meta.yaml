@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/mass0/OneDrive/Desktop/Airflow_dl_praactice/mlruns/0/b8130c573c4c426f94da82aba6ff08e9/artifacts
+end_time: 1759178631572
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b8130c573c4c426f94da82aba6ff08e9
+run_name: luminous-stag-243
+run_uuid: b8130c573c4c426f94da82aba6ff08e9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759178627854
+status: 4
+tags: []
+user_id: mass0
